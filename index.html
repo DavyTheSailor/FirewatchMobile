@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><link rel="icon" href="data:,">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#43382d">
+    <title>Switchback · Pine Ridge, 1970</title>
+    <link rel="stylesheet" href="./src/menu.css">
+    <script type="importmap">
+        {"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.180.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.180.0/examples/jsm/"}}
+    </script>
+    <link rel="stylesheet" href="./src/style.css">
+</head>
+<body>
+<div id="loading" role="status"><div><small>PINE RIDGE &nbsp; / &nbsp; OCTOBER 1970</small><h1>SWITCHBACK</h1><progress max="8" value="0"></progress><p id="loadStage">Preparing the ridge...</p></div></div>
+<canvas id="world" aria-label="Pine Ridge"></canvas>
+<div id="hud"><span id="hint"></span><div id="subtitle" role="status"></div></div>
+<div id="title"><div><small>FIELD RECORDINGS &nbsp; / &nbsp; 07</small><h1>SWITCHBACK</h1><p>PINE RIDGE &nbsp; · &nbsp; OCTOBER 1970</p><nav><button id="start" disabled>Preparing the ridge…</button><button id="arrival" hidden>Begin at the motel</button><button id="options" hidden>Settings</button><button id="keys" hidden>Controls</button><button id="credits" hidden>Credits</button></nav><p id="creditText" hidden>Landscape · Poly Haven<br>Tower · AspectStudios<br>Poles · Ansh_Singla<br>Sedan · Libau Media<br>Panel · Alex Filip<br>Equipment · TECHNÈS, Marek Picheta, fisherfx.pro, Webster3D<br>Radio: Whostea<br>Crickets: Thatcher (CC BY-SA 3.0)<br>Rain: Caesar<br>Full licenses in ASSETS.md</p></div></div>
+<main id="book" hidden>
+<section><small>PINE RIDGE &nbsp; / &nbsp; FIELD LOG 07</small><h1>Switchback</h1><p>October 1970</p><hr><div id="summary">Preparing the ridge…</div><nav id="tabs"></nav></section>
+<section><small id="section">FIELD JOURNAL</small><div id="page"></div></section>
+</main>
+<div id="touch" hidden><button data-act="forward">↑</button><button data-act="back">↓</button><button data-act="use">Use</button><button data-act="lamp">Light</button><button data-act="journal">Log</button><button data-act="bag">Bag</button><button data-act="skip">Skip</button></div>
+<script type="module" src="./src/game.js"></script></body></html>

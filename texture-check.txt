@@ -1,0 +1,11 @@
+PASS title
+PASS arrive
+PASS trunk: 16 items + 2 actions
+PASS all imported equipment instances
+PASS Sony equipped
+PASS recording and finder
+PASS lamp swap
+PASS switch on
+PASS switch off
+PASS pause journal
+{ errors: 0 }
